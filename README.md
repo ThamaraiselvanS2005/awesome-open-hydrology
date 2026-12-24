@@ -52,6 +52,7 @@ Awesome software projects sub-categorized by focus.
 - ![Awesome](media/icon/awesome.png) [omfvista](https://github.com/OpenGeoVis/omfvista) – ![Python](media/icon/python.png) PyVista interface for the [Open Mining Format (omf)](#miscellaneous) package 
 - ![Awesome](media/icon/awesome.png) [PVGeo](https://github.com/OpenGeoVis/PVGeo) – [![Python](media/icon/python.png)](https://pypi.org/project/PVGeo/) [![ParaView](media/icon/paraview.png)](https://www.paraview.org) Data and model visualization in ParaView and Visualization Toolkit (VTK) via PyVista 
 - ![Awesome](media/icon/awesome.png) [PyVista](https://github.com/pyvista/pyvista) – ![Python](media/icon/python.png) 3D plotting and mesh analysis through a streamlined interface for the Visualization Toolkit (VTK) 
+- [River Atlas](https://github.com/ThamaraiselvanS2005/river-atlas/tree/main/river_atlas) – ![Python](media/icon/python.png) Compare water quality readings between stations by shared month or matching sampling date
 
 ### Platforms
 <a name="platforms"></a>
